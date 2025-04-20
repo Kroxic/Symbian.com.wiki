@@ -1,0 +1,2 @@
+Welcome to the Symbian Geek.com 
+The purpose of this website I made is to provide Music (Music between 1980-2009 or lower), Games (Jad, Jar, sis, sisx) and Applications for devices such as Nokia, Sony Ericson, Samsung or Motorola that you have or use in your home. At the same time, you can ask questions about Nokia and Other Phones and ask questions to Modernators (those who know these things) from the Support Section and you can do more things. There is no Development for Now, but when there are Developments, this Github Page will Show the Innovations in the Site.
